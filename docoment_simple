@@ -1,0 +1,36 @@
+
+
+
+var ducment={
+
+
+
+
+Code:"ABW",
+Name:"Aruba",
+Continent:"North America",
+Region:"Caribbean",
+SurfaceArea:"193.00",
+IndepYear:null,
+Population:103000,
+LifeExpectancy:"78.4",
+GNP:"828.00",
+GNPOld:"793.00",
+LocalName:"Aruba",
+GovernmentForm:"Nonmetropolitan Territory of The Netherlands",
+HeadOfState:"Beatrix",
+Capital:"129",
+Code2:"AW",
+
+
+
+
+
+}
+
+
+
+
+
+
+db.products.insertOne(ducment)
